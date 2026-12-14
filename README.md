@@ -1,6 +1,6 @@
-## Hi there 👋
-🌱 I’m currently a Master Student in Automation Engineering and Robotics
-📫 How to reach me: anthonypuzone@gmail.com
+# Hi there 👋
+🌱 I’m currently a Master Student in Automation Engineering and Robotics &nbsp;
+📫 How to reach me: anthonypuzone@gmail.com &nbsp;
 
 <!--
 **antoniopuzone/antoniopuzone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
